@@ -2,7 +2,7 @@
   "source": [
     "https://www.sihf.ch/de/game-center/liga/spielplan/123-3?group=74720"
   ],
-  "updated_at": "2026-11-25T17:36:04+00:00",
+  "updated_at": "2026-11-29T15:51:06+00:00",
   "games": [
     {
       "date": "2026-10-03",
@@ -318,6 +318,48 @@
       "home_score": 5,
       "away": "HC Dragon Thun gelb",
       "away_score": 14
+    },
+    {
+      "date": "2026-11-27",
+      "home": "HC NWU",
+      "home_score": 8,
+      "away": "SC Lyss",
+      "away_score": 6
+    },
+    {
+      "date": "2026-11-28",
+      "home": "Argovia Stars",
+      "home_score": 7,
+      "away": "HC Lugano 2 BIANCO",
+      "away_score": 2
+    },
+    {
+      "date": "2026-11-28",
+      "home": "EHC Basel Nachwuchs I",
+      "home_score": 7,
+      "away": "EV Zug II",
+      "away_score": 4
+    },
+    {
+      "date": "2026-11-28",
+      "home": "HC Dragon Thun gelb",
+      "home_score": 4,
+      "away": "Brandis Juniors",
+      "away_score": 5
+    },
+    {
+      "date": "2026-11-28",
+      "home": "SC Langenthal",
+      "home_score": 5,
+      "away": "Hockey Innerschwyz HCI II",
+      "away_score": 3
+    },
+    {
+      "date": "2026-11-29",
+      "home": "EHC Olten Prospect",
+      "home_score": 10,
+      "away": "EHC Burgdorf",
+      "away_score": 0
     }
   ]
 }
