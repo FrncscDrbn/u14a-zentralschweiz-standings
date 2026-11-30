@@ -8,7 +8,7 @@
     "https://www.sihf.ch/de/game-center/team/spielplan/124-3-104011",
     "https://www.sihf.ch/de/game-center/team/spielplan/124-3-105874"
   ],
-  "updated_at": "2026-11-22T14:39:30+00:00",
+  "updated_at": "2026-11-29T15:38:11+00:00",
   "games": [
     {
       "date": "2026-09-26",
@@ -212,6 +212,20 @@
       "home_score": 6,
       "away": "Hockey Innerschwyz HCI II",
       "away_score": 3
+    },
+    {
+      "date": "2026-11-25",
+      "home": "EHC Sursee",
+      "home_score": 4,
+      "away": "HC Wohlen Freiamt",
+      "away_score": 14
+    },
+    {
+      "date": "2026-11-28",
+      "home": "HC NWU Black",
+      "home_score": 3,
+      "away": "HC NWU Green",
+      "away_score": 6
     }
   ]
 }
