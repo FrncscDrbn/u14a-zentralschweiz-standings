@@ -2,7 +2,7 @@
   "source": [
     "https://www.sihf.ch/de/game-center/liga/spielplan/123-3?group=74720"
   ],
-  "updated_at": "2026-11-29T15:51:06+00:00",
+  "updated_at": "2026-12-05T15:54:54+00:00",
   "games": [
     {
       "date": "2026-10-03",
@@ -360,6 +360,13 @@
       "home_score": 10,
       "away": "EHC Burgdorf",
       "away_score": 0
+    },
+    {
+      "date": "2026-12-05",
+      "home": "HC Lugano 2 BIANCO",
+      "home_score": 1,
+      "away": "EHC Basel Nachwuchs I",
+      "away_score": 11
     }
   ]
 }
