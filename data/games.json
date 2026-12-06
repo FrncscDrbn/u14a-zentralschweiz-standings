@@ -8,7 +8,7 @@
     "https://www.sihf.ch/de/game-center/team/spielplan/124-3-104011",
     "https://www.sihf.ch/de/game-center/team/spielplan/124-3-105874"
   ],
-  "updated_at": "2026-11-30T19:22:42+00:00",
+  "updated_at": "2026-12-06T14:39:19+00:00",
   "games": [
     {
       "date": "2026-09-26",
@@ -240,6 +240,20 @@
       "home_score": 7,
       "away": "EHC Basel Nachwuchs",
       "away_score": 3
+    },
+    {
+      "date": "2026-12-06",
+      "home": "Argovia Stars",
+      "home_score": 4,
+      "away": "EHC Sursee",
+      "away_score": 3
+    },
+    {
+      "date": "2026-12-06",
+      "home": "HC Wohlen Freiamt",
+      "home_score": 3,
+      "away": "HC NWU Black",
+      "away_score": 2
     }
   ]
 }
