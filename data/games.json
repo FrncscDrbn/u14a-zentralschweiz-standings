@@ -8,7 +8,7 @@
     "https://www.sihf.ch/de/game-center/team/spielplan/124-3-104011",
     "https://www.sihf.ch/de/game-center/team/spielplan/124-3-105874"
   ],
-  "updated_at": "2026-12-06T14:39:19+00:00",
+  "updated_at": "2026-12-11T23:38:31+00:00",
   "games": [
     {
       "date": "2026-09-26",
@@ -246,6 +246,20 @@
       "home": "Argovia Stars",
       "home_score": 4,
       "away": "EHC Sursee",
+      "away_score": 3
+    },
+    {
+      "date": "2026-12-06",
+      "home": "EHC Basel Nachwuchs",
+      "home_score": 5,
+      "away": "LUNOXX Reinach",
+      "away_score": 9
+    },
+    {
+      "date": "2026-12-06",
+      "home": "HC NWU Green",
+      "home_score": 4,
+      "away": "Hockey Innerschwyz HCI II",
       "away_score": 3
     },
     {
